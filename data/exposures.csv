@@ -1,0 +1,13 @@
+business_unit,currency_pair,direction,notional_tnd,maturity_months,counterparty
+Dairy Import,EUR_TND,payable,2500000,3,European Supplier A
+Dairy Import,EUR_TND,payable,1800000,6,European Supplier B
+Juice Export,EUR_TND,receivable,1200000,3,French Distributor
+Packaging,USD_TND,payable,3200000,6,US Packaging Corp
+Packaging,USD_TND,payable,1500000,12,US Chemical Inc
+Dairy Export,USD_TND,receivable,800000,3,Libyan Buyer
+Equipment,EUR_TND,payable,4500000,12,German Machinery AG
+Raw Materials,USD_TND,payable,2100000,3,Brazilian Commodities
+Raw Materials,GBP_TND,payable,900000,6,UK Ingredients Ltd
+Juice Export,GBP_TND,receivable,600000,6,UK Retailer
+Dairy Import,EUR_TND,payable,1600000,9,Italian Dairy Co
+Equipment,USD_TND,payable,2800000,9,US Tech Systems
